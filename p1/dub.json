@@ -1,0 +1,7 @@
+{
+    "authors": ["Alex"],
+    "description": "A minimal D application.",
+    "license": "proprietary",
+    "name": "p1",
+    "stringImportPaths": ["$ROOT_PACKAGE_DIR/source", "source"]
+}

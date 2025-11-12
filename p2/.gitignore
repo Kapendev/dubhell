@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/p2
+p2.so
+p2.dylib
+p2.dll
+p2.a
+p2.lib
+p2-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst

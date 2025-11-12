@@ -1,0 +1,11 @@
+{
+	"authors": [
+		"Alex"
+	],
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"name": "p2",
+    "dependencies": {
+        "p1": { "path": "../p1" }
+	}
+}
